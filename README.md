@@ -56,9 +56,6 @@ The notebook runs top to bottom in Google Colab (Python, pandas, NumPy, scikit-l
 
 **The data is not included.** The stock panel was provided through the course and is derived from licensed databases (Jensen, Kelly & Pedersen global factor data, built from CRSP and Compustat), so it cannot be redistributed. To run the notebook you need `us_stock_panel.parquet` and `us_stock_characteristics.csv` in a Google Drive folder named `FIN438_Project`. The monthly risk-free rate is downloaded automatically from the Kenneth French Data Library.
 
-## Team
-
-Ayden Wong, Matthew Long, Andrew Klaich, Josh Saarnio, Deven Pawar
 
 ## References
 
